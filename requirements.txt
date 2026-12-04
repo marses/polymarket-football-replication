@@ -1,0 +1,10 @@
+# Versions used for the published calculations:
+# Python 3.14.0, DuckDB 2.0.0, PyArrow 26.0.1, pandas 3.1.1,
+# NumPy 2.5.4, Matplotlib 3.11.2.
+# Polars is required by the World Cup downloader. Its version was not recorded.
+duckdb>=1.4
+pandas>=2.2
+numpy>=2.0
+pyarrow>=17
+matplotlib>=3.8
+polars>=1.0

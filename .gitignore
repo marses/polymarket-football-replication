@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+tmp/
+data/
+output/**/*.parquet
+output/**/*.json
+output/**/*.jsonl
+output/**/*.csv
+output/**/*.png
+output/**/*.pdf
+output/**/*.log
+output/**/tmp/
+output/**/.mpl/
+output/**/.cache/
+**/.mpl/
+*.done.json
